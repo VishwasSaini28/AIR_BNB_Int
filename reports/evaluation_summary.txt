@@ -1,0 +1,26 @@
+CLASSIFICATION RESULTS
+
+Accuracy : 0.8444
+Precision : 0.6228
+Recall : 0.8559
+F1 Score : 0.7209
+ROC-AUC : 0.9302
+
+              precision    recall  f1-score   support
+
+           0       0.95      0.84      0.89     15303
+           1       0.62      0.86      0.72      4697
+
+    accuracy                           0.84     20000
+   macro avg       0.79      0.85      0.81     20000
+weighted avg       0.87      0.84      0.85     20000
+
+
+REGRESSION RESULTS
+
+MAE : 1399705.3934
+RMSE : 1725890.4196
+MAPE : 100.00
+MdAPE : 100.00
+R² : -1.9217
+R² (log) : -317.7983

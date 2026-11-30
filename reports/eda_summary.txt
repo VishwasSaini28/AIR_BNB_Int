@@ -1,0 +1,5 @@
+Dataset Shape: (10000, 48)
+
+Average Revenue: 2,330,733
+
+Average Occupancy: 95.95

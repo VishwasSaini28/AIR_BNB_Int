@@ -1,0 +1,37 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# ---------- Virtual environments ----------
+venv/
+.venv/
+env/
+
+# ---------- Secrets ----------
+.env
+*.key
+secrets.toml
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+
+# ---------- Project: large / regenerable files ----------
+# Models, encoders, feature lists, SHAP backgrounds
+models/*.pkl
+# Datasets (can exceed GitHub's 100 MB limit)
+data/*.csv
+
+# Keep the folders and reports in the repo
+!models/.gitkeep
+!data/.gitkeep
+# reports/*.png and reports/evaluation_summary.txt are tracked on purpose
+
+# ---------- IDE / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
