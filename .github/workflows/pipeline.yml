@@ -1,7 +1,7 @@
 name: Run ML pipeline
 
 on:
-  workflow_dispatch:   # adds a "Run workflow" button in the Actions tab
+  workflow_dispatch:
   push:
     branches: [main]
 
@@ -18,14 +18,14 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-            - name: Run pipeline
+      - name: Run pipeline
         run: |
           mkdir -p data models reports
           python data_generator.py
           python data_cleaning.py
-          [ -f airbnb_cleaned_dataset.csv ] && mv airbnb_cleaned_dataset.csv data/ || true
+          if [ -f airbnb_cleaned_dataset.csv ]; then mv airbnb_cleaned_dataset.csv data/; fi
           python feature_engineering.py
-          [ -f airbnb_featured_dataset.csv ] && mv airbnb_featured_dataset.csv data/ || true
+          if [ -f airbnb_featured_dataset.csv ]; then mv airbnb_featured_dataset.csv data/; fi
           python train_classification.py
           python train_regression.py
           python model_evaluation.py
